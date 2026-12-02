@@ -1,0 +1,788 @@
+<p>C Programming - All Programs BY Pranav TAMANE</p>
+<p>(56 programs)</p>
+<h2>Header used by all programs</h2>
+<p>#include &lt;stdio.h&gt;</p>
+<p>#define PI 3.14159</p>
+<p>Every program below is written as a function (q1, q2, ...). The main() function at the end of the document lets you run any of them by typing its question number.</p>
+<h1>A. Input / Output and Calculations</h1>
+<h2>Question 1: Accept a student's name, roll number and branch, then display the details</h2>
+<p>void q1(void)</p>
+<p>{</p>
+<p>char name[50], branch[30];</p>
+<p>int roll;</p>
+<p>printf("Enter student name: ");</p>
+<p>scanf(" %[^\n]", name);</p>
+<p>printf("Enter roll number: ");</p>
+<p>scanf("%d", &amp;roll);</p>
+<p>printf("Enter branch: ");</p>
+<p>scanf(" %[^\n]", branch);</p>
+<p>printf("\n--- Student Details ---\n");</p>
+<p>printf("Name : %s\n", name);</p>
+<p>printf("Roll No: %d\n", roll);</p>
+<p>printf("Branch : %s\n", branch);</p>
+<p>}</p>
+<h2>Question 2: Accept two integers and display their sum, difference, product and quotient</h2>
+<p>void q2(void)</p>
+<p>{</p>
+<p>int a, b;</p>
+<p>printf("Enter two integers: ");</p>
+<p>scanf("%d %d", &amp;a, &amp;b);</p>
+<p>printf("Sum = %d\n", a + b);</p>
+<p>printf("Difference = %d\n", a - b);</p>
+<p>printf("Product = %d\n", a * b);</p>
+<p>if (b != 0)</p>
+<p>printf("Quotient = %d\n", a / b);</p>
+<p>else</p>
+<p>printf("Quotient = Cannot divide by zero\n");</p>
+<p>}</p>
+<h2>Question 3: Accept two float numbers and display their sum, difference, product and quotient</h2>
+<p>void q3(void)</p>
+<p>{</p>
+<p>float a, b;</p>
+<p>printf("Enter two float numbers: ");</p>
+<p>scanf("%f %f", &amp;a, &amp;b);</p>
+<p>printf("Sum = %.2f\n", a + b);</p>
+<p>printf("Difference = %.2f\n", a - b);</p>
+<p>printf("Product = %.2f\n", a * b);</p>
+<p>if (b != 0)</p>
+<p>printf("Quotient = %.2f\n", a / b);</p>
+<p>else</p>
+<p>printf("Quotient = Cannot divide by zero\n");</p>
+<p>}</p>
+<h2>Question 4: Accept the length and breadth of a rectangle and calculate its area</h2>
+<p>void q4(void)</p>
+<p>{</p>
+<p>float length, breadth, area;</p>
+<p>printf("Enter length and breadth: ");</p>
+<p>scanf("%f %f", &amp;length, &amp;breadth);</p>
+<p>area = length * breadth; /* area = l * b */</p>
+<p>printf("Area of rectangle = %.2f\n", area);</p>
+<p>}</p>
+<h2>Question 5: Accept the radius of a circle and calculate its area</h2>
+<p>void q5(void)</p>
+<p>{</p>
+<p>float r, area;</p>
+<p>printf("Enter radius: ");</p>
+<p>scanf("%f", &amp;r);</p>
+<p>area = PI * r * r; /* area = pi * r * r */</p>
+<p>printf("Area of circle = %.2f\n", area);</p>
+<p>}</p>
+<h2>Question 6: Accept the side of a square and calculate its area</h2>
+<p>void q6(void)</p>
+<p>{</p>
+<p>float side, area;</p>
+<p>printf("Enter side of square: ");</p>
+<p>scanf("%f", &amp;side);</p>
+<p>area = side * side; /* area = side * side */</p>
+<p>printf("Area of square = %.2f\n", area);</p>
+<p>}</p>
+<h2>Question 7: Accept the base and height of a triangle and calculate its area</h2>
+<p>void q7(void)</p>
+<p>{</p>
+<p>float base, height, area;</p>
+<p>printf("Enter base and height: ");</p>
+<p>scanf("%f %f", &amp;base, &amp;height);</p>
+<p>area = 0.5 * base * height; /* area = 1/2 * base * height */</p>
+<p>printf("Area of triangle = %.2f\n", area);</p>
+<p>}</p>
+<h2>Question 8: Accept five subject marks and calculate the total marks and average</h2>
+<p>void q8(void)</p>
+<p>{</p>
+<p>float m1, m2, m3, m4, m5, total, average;</p>
+<p>printf("Enter marks of 5 subjects: ");</p>
+<p>scanf("%f %f %f %f %f", &amp;m1, &amp;m2, &amp;m3, &amp;m4, &amp;m5);</p>
+<p>total = m1 + m2 + m3 + m4 + m5;</p>
+<p>average = total / 5;</p>
+<p>printf("Total marks = %.2f\n", total);</p>
+<p>printf("Average = %.2f\n", average);</p>
+<p>}</p>
+<h2>Question 9: Accept the basic salary and calculate the annual salary</h2>
+<p>void q9(void)</p>
+<p>{</p>
+<p>float basic, annual;</p>
+<p>printf("Enter monthly basic salary: ");</p>
+<p>scanf("%f", &amp;basic);</p>
+<p>annual = basic * 12; /* 12 months in a year */</p>
+<p>printf("Annual salary = %.2f\n", annual);</p>
+<p>}</p>
+<h2>Question 10: Accept the price and quantity of a product and calculate the total bill</h2>
+<p>void q10(void)</p>
+<p>{</p>
+<p>float price, bill;</p>
+<p>int quantity;</p>
+<p>printf("Enter price and quantity: ");</p>
+<p>scanf("%f %d", &amp;price, &amp;quantity);</p>
+<p>bill = price * quantity;</p>
+<p>printf("Total bill = %.2f\n", bill);</p>
+<p>}</p>
+<h2>Question 11: Accept the cost of three items and calculate the final amount</h2>
+<p>void q11(void)</p>
+<p>{</p>
+<p>float c1, c2, c3, total;</p>
+<p>printf("Enter cost of three items: ");</p>
+<p>scanf("%f %f %f", &amp;c1, &amp;c2, &amp;c3);</p>
+<p>total = c1 + c2 + c3;</p>
+<p>printf("Final amount = %.2f\n", total);</p>
+<p>}</p>
+<h2>Question 12: Accept the length, width and height of a box and calculate its volume</h2>
+<p>void q12(void)</p>
+<p>{</p>
+<p>float l, w, h, volume;</p>
+<p>printf("Enter length, width and height: ");</p>
+<p>scanf("%f %f %f", &amp;l, &amp;w, &amp;h);</p>
+<p>volume = l * w * h; /* volume = l * w * h */</p>
+<p>printf("Volume of box = %.2f\n", volume);</p>
+<p>}</p>
+<h2>Question 13: Accept the radius and height of a cylinder and calculate its volume</h2>
+<p>void q13(void)</p>
+<p>{</p>
+<p>float r, h, volume;</p>
+<p>printf("Enter radius and height: ");</p>
+<p>scanf("%f %f", &amp;r, &amp;h);</p>
+<p>volume = PI * r * r * h; /* volume = pi * r * r * h */</p>
+<p>printf("Volume of cylinder = %.2f\n", volume);</p>
+<p>}</p>
+<h2>Question 14: Accept a person's name, age and city, then display the information</h2>
+<p>void q14(void)</p>
+<p>{</p>
+<p>char name[50], city[30];</p>
+<p>int age;</p>
+<p>printf("Enter name: ");</p>
+<p>scanf(" %[^\n]", name);</p>
+<p>printf("Enter age: ");</p>
+<p>scanf("%d", &amp;age);</p>
+<p>printf("Enter city: ");</p>
+<p>scanf(" %[^\n]", city);</p>
+<p>printf("\n--- Person Information ---\n");</p>
+<p>printf("Name: %s\n", name);</p>
+<p>printf("Age : %d\n", age);</p>
+<p>printf("City: %s\n", city);</p>
+<p>}</p>
+<h2>Question 15: Accept an employee's name, ID and monthly salary, then display the details</h2>
+<p>void q15(void)</p>
+<p>{</p>
+<p>char name[50];</p>
+<p>int id;</p>
+<p>float salary;</p>
+<p>printf("Enter employee name: ");</p>
+<p>scanf(" %[^\n]", name);</p>
+<p>printf("Enter employee ID: ");</p>
+<p>scanf("%d", &amp;id);</p>
+<p>printf("Enter monthly salary: ");</p>
+<p>scanf("%f", &amp;salary);</p>
+<p>printf("\n--- Employee Details ---\n");</p>
+<p>printf("Name : %s\n", name);</p>
+<p>printf("ID : %d\n", id);</p>
+<p>printf("Salary : %.2f\n", salary);</p>
+<p>}</p>
+<h2>Question 16: Accept two floating-point numbers and calculate their average</h2>
+<p>void q16(void)</p>
+<p>{</p>
+<p>float a, b, avg;</p>
+<p>printf("Enter two floating-point numbers: ");</p>
+<p>scanf("%f %f", &amp;a, &amp;b);</p>
+<p>avg = (a + b) / 2;</p>
+<p>printf("Average = %.2f\n", avg);</p>
+<p>}</p>
+<h2>Question 17: Accept three integers and calculate their sum and average</h2>
+<p>void q17(void)</p>
+<p>{</p>
+<p>int a, b, c, sum;</p>
+<p>float avg;</p>
+<p>printf("Enter three integers: ");</p>
+<p>scanf("%d %d %d", &amp;a, &amp;b, &amp;c);</p>
+<p>sum = a + b + c;</p>
+<p>avg = sum / 3.0; /* 3.0 so the result keeps decimals */</p>
+<p>printf("Sum = %d\n", sum);</p>
+<p>printf("Average = %.2f\n", avg);</p>
+<p>}</p>
+<h2>Question 18: Accept four integers and calculate their sum and average</h2>
+<p>void q18(void)</p>
+<p>{</p>
+<p>int a, b, c, d, sum;</p>
+<p>float avg;</p>
+<p>printf("Enter four integers: ");</p>
+<p>scanf("%d %d %d %d", &amp;a, &amp;b, &amp;c, &amp;d);</p>
+<p>sum = a + b + c + d;</p>
+<p>avg = sum / 4.0;</p>
+<p>printf("Sum = %d\n", sum);</p>
+<p>printf("Average = %.2f\n", avg);</p>
+<p>}</p>
+<h2>Question 19: Accept the number of lectures attended and total lectures, then calculate the attendance percentage</h2>
+<p>void q19(void)</p>
+<p>{</p>
+<p>float attended, total, percentage;</p>
+<p>printf("Enter lectures attended and total lectures: ");</p>
+<p>scanf("%f %f", &amp;attended, &amp;total);</p>
+<p>if (total &gt; 0) {</p>
+<p>percentage = (attended / total) * 100;</p>
+<p>printf("Attendance percentage = %.2f%%\n", percentage);</p>
+<p>} else {</p>
+<p>printf("Total lectures must be greater than 0\n");</p>
+<p>}</p>
+<p>}</p>
+<h2>Question 20: Accept three side lengths and calculate the perimeter of a triangle</h2>
+<p>void q20(void)</p>
+<p>{</p>
+<p>float a, b, c, perimeter;</p>
+<p>printf("Enter three sides of triangle: ");</p>
+<p>scanf("%f %f %f", &amp;a, &amp;b, &amp;c);</p>
+<p>perimeter = a + b + c;</p>
+<p>printf("Perimeter of triangle = %.2f\n", perimeter);</p>
+<p>}</p>
+<h2>Question 21: Accept the number of notebooks and the price of each notebook, then calculate the total cost</h2>
+<p>void q21(void)</p>
+<p>{</p>
+<p>int notebooks;</p>
+<p>float price, total;</p>
+<p>printf("Enter number of notebooks and price of each: ");</p>
+<p>scanf("%d %f", &amp;notebooks, &amp;price);</p>
+<p>total = notebooks * price;</p>
+<p>printf("Total cost = %.2f\n", total);</p>
+<p>}</p>
+<h2>Question 22: Accept the number of apples and the price per apple, then calculate the total amount</h2>
+<p>void q22(void)</p>
+<p>{</p>
+<p>int apples;</p>
+<p>float price, total;</p>
+<p>printf("Enter number of apples and price per apple: ");</p>
+<p>scanf("%d %f", &amp;apples, &amp;price);</p>
+<p>total = apples * price;</p>
+<p>printf("Total amount = %.2f\n", total);</p>
+<p>}</p>
+<h2>Question 23: Accept the width and height of a wall and calculate its area for painting</h2>
+<p>void q23(void)</p>
+<p>{</p>
+<p>float width, height, area;</p>
+<p>printf("Enter width and height of wall: ");</p>
+<p>scanf("%f %f", &amp;width, &amp;height);</p>
+<p>area = width * height;</p>
+<p>printf("Area to paint = %.2f\n", area);</p>
+<p>}</p>
+<h2>Question 24: Accept the radius of a sphere and calculate its surface area</h2>
+<p>void q24(void)</p>
+<p>{</p>
+<p>float r, area;</p>
+<p>printf("Enter radius of sphere: ");</p>
+<p>scanf("%f", &amp;r);</p>
+<p>area = 4 * PI * r * r; /* surface area = 4 * pi * r * r */</p>
+<p>printf("Surface area of sphere = %.2f\n", area);</p>
+<p>}</p>
+<h2>Question 25: Accept the number of working days and daily wages, then calculate the total salary</h2>
+<p>void q25(void)</p>
+<p>{</p>
+<p>int days;</p>
+<p>float wage, salary;</p>
+<p>printf("Enter working days and daily wage: ");</p>
+<p>scanf("%d %f", &amp;days, &amp;wage);</p>
+<p>salary = days * wage;</p>
+<p>printf("Total salary = %.2f\n", salary);</p>
+<p>}</p>
+<h1>B. Decision Making (if-else)</h1>
+<h2>Question 26: Check whether a person is Adult or Minor</h2>
+<p>void q26(void)</p>
+<p>{</p>
+<p>int age;</p>
+<p>printf("Enter age: ");</p>
+<p>scanf("%d", &amp;age);</p>
+<p>if (age &gt;= 18)</p>
+<p>printf("Person is an Adult\n");</p>
+<p>else</p>
+<p>printf("Person is a Minor\n");</p>
+<p>}</p>
+<h2>Question 27: Check whether a number is zero or non-zero</h2>
+<p>void q27(void)</p>
+<p>{</p>
+<p>int n;</p>
+<p>printf("Enter a number: ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>if (n == 0)</p>
+<p>printf("Number is zero\n");</p>
+<p>else</p>
+<p>printf("Number is non-zero\n");</p>
+<p>}</p>
+<h2>Question 28: Check Leap Year</h2>
+<p>void q28(void)</p>
+<p>{</p>
+<p>int year;</p>
+<p>printf("Enter a year: ");</p>
+<p>scanf("%d", &amp;year);</p>
+<p>/* divisible by 400, or divisible by 4 but not by 100 */</p>
+<p>if ((year % 400 == 0) || (year % 4 == 0 &amp;&amp; year % 100 != 0))</p>
+<p>printf("%d is a Leap Year\n", year);</p>
+<p>else</p>
+<p>printf("%d is not a Leap Year\n", year);</p>
+<p>}</p>
+<h2>Question 29: Check Voting Eligibility</h2>
+<p>void q29(void)</p>
+<p>{</p>
+<p>int age;</p>
+<p>printf("Enter age: ");</p>
+<p>scanf("%d", &amp;age);</p>
+<p>if (age &gt;= 18)</p>
+<p>printf("Eligible to vote\n");</p>
+<p>else</p>
+<p>printf("Not eligible to vote\n");</p>
+<p>}</p>
+<h2>Question 30: Find maximum / minimum of three numbers</h2>
+<p>void q30(void)</p>
+<p>{</p>
+<p>int a, b, c, max, min;</p>
+<p>printf("Enter three numbers: ");</p>
+<p>scanf("%d %d %d", &amp;a, &amp;b, &amp;c);</p>
+<p>max = a;</p>
+<p>min = a;</p>
+<p>if (b &gt; max) max = b;</p>
+<p>if (c &gt; max) max = c;</p>
+<p>if (b &lt; min) min = b;</p>
+<p>if (c &lt; min) min = c;</p>
+<p>printf("Maximum = %d\n", max);</p>
+<p>printf("Minimum = %d\n", min);</p>
+<p>}</p>
+<h2>Question 31: Check Age Category - child, teenager or adult</h2>
+<p>void q31(void)</p>
+<p>{</p>
+<p>int age;</p>
+<p>printf("Enter age: ");</p>
+<p>scanf("%d", &amp;age);</p>
+<p>if (age &lt; 13)</p>
+<p>printf("Child\n");</p>
+<p>else if (age &lt; 20)</p>
+<p>printf("Teenager\n");</p>
+<p>else</p>
+<p>printf("Adult\n");</p>
+<p>}</p>
+<h2>Question 32: Check whether a number is Positive, Negative or Zero</h2>
+<p>void q32(void)</p>
+<p>{</p>
+<p>int n;</p>
+<p>printf("Enter a number: ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>if (n &gt; 0)</p>
+<p>printf("Positive\n");</p>
+<p>else if (n &lt; 0)</p>
+<p>printf("Negative\n");</p>
+<p>else</p>
+<p>printf("Zero\n");</p>
+<p>}</p>
+<h2>Question 33: Check Divisibility by 3, 5, 7 and 11</h2>
+<p>void q33(void)</p>
+<p>{</p>
+<p>int n;</p>
+<p>printf("Enter a number: ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>printf("Divisible by 3 : %s\n", (n % 3 == 0) ? "Yes" : "No");</p>
+<p>printf("Divisible by 5 : %s\n", (n % 5 == 0) ? "Yes" : "No");</p>
+<p>printf("Divisible by 7 : %s\n", (n % 7 == 0) ? "Yes" : "No");</p>
+<p>printf("Divisible by 11 : %s\n", (n % 11 == 0) ? "Yes" : "No");</p>
+<p>}</p>
+<h2>Question 34: Check Student Result - Pass or Fail</h2>
+<p>void q34(void)</p>
+<p>{</p>
+<p>float marks;</p>
+<p>printf("Enter marks (out of 100): ");</p>
+<p>scanf("%f", &amp;marks);</p>
+<p>if (marks &gt;= 40) /* 40 is the passing marks */</p>
+<p>printf("Result: Pass\n");</p>
+<p>else</p>
+<p>printf("Result: Fail\n");</p>
+<p>}</p>
+<h2>Question 35: Check Exam Eligibility (attendance &gt;= 75% then eligible, else not eligible)</h2>
+<p>void q35(void)</p>
+<p>{</p>
+<p>float attendance;</p>
+<p>printf("Enter attendance percentage: ");</p>
+<p>scanf("%f", &amp;attendance);</p>
+<p>if (attendance &gt;= 75)</p>
+<p>printf("Student is eligible for the exam\n");</p>
+<p>else</p>
+<p>printf("Student is not eligible for the exam\n");</p>
+<p>}</p>
+<h1>C. Loops</h1>
+<h2>Question 36: Reverse the number</h2>
+<p>void q36(void)</p>
+<p>{</p>
+<p>int n, rev = 0, digit;</p>
+<p>printf("Enter a number: ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>while (n != 0) {</p>
+<p>digit = n % 10; /* take the last digit */</p>
+<p>rev = rev * 10 + digit; /* add it to the reversed number */</p>
+<p>n = n / 10; /* remove the last digit */</p>
+<p>}</p>
+<p>printf("Reversed number = %d\n", rev);</p>
+<p>}</p>
+<h2>Question 37: Fibonacci series</h2>
+<p>void q37(void)</p>
+<p>{</p>
+<p>int n, i, a = 0, b = 1, next;</p>
+<p>printf("How many terms? ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>printf("Fibonacci series: ");</p>
+<p>for (i = 1; i &lt;= n; i++) {</p>
+<p>printf("%d ", a);</p>
+<p>next = a + b;</p>
+<p>a = b;</p>
+<p>b = next;</p>
+<p>}</p>
+<p>printf("\n");</p>
+<p>}</p>
+<h2>Question 38: Armstrong number</h2>
+<p>void q38(void)</p>
+<p>{</p>
+<p>int n, temp, digit, digits = 0, i, power, sum = 0;</p>
+<p>printf("Enter a number: ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>/* count the digits */</p>
+<p>temp = n;</p>
+<p>while (temp != 0) {</p>
+<p>digits++;</p>
+<p>temp = temp / 10;</p>
+<p>}</p>
+<p>/* add each digit raised to the power of number of digits */</p>
+<p>temp = n;</p>
+<p>while (temp != 0) {</p>
+<p>digit = temp % 10;</p>
+<p>power = 1;</p>
+<p>for (i = 0; i &lt; digits; i++)</p>
+<p>power = power * digit;</p>
+<p>sum = sum + power;</p>
+<p>temp = temp / 10;</p>
+<p>}</p>
+<p>if (sum == n)</p>
+<p>printf("%d is an Armstrong number\n", n);</p>
+<p>else</p>
+<p>printf("%d is not an Armstrong number\n", n);</p>
+<p>}</p>
+<h2>Question 39: Prime number</h2>
+<p>void q39(void)</p>
+<p>{</p>
+<p>int n, i, isPrime = 1;</p>
+<p>printf("Enter a number: ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>if (n &lt;= 1)</p>
+<p>isPrime = 0;</p>
+<p>for (i = 2; i * i &lt;= n; i++) {</p>
+<p>if (n % i == 0) {</p>
+<p>isPrime = 0;</p>
+<p>break;</p>
+<p>}</p>
+<p>}</p>
+<p>if (isPrime)</p>
+<p>printf("%d is a Prime number\n", n);</p>
+<p>else</p>
+<p>printf("%d is not a Prime number\n", n);</p>
+<p>}</p>
+<h2>Question 40: Sum of all numbers from 1 to 25</h2>
+<p>void q40(void)</p>
+<p>{</p>
+<p>int i, sum = 0;</p>
+<p>for (i = 1; i &lt;= 25; i++)</p>
+<p>sum = sum + i;</p>
+<p>printf("Sum of numbers from 1 to 25 = %d\n", sum);</p>
+<p>}</p>
+<h2>Question 41: Sum of even / odd numbers from 1 to 25</h2>
+<p>void q41(void)</p>
+<p>{</p>
+<p>int i, evenSum = 0, oddSum = 0;</p>
+<p>for (i = 1; i &lt;= 25; i++) {</p>
+<p>if (i % 2 == 0)</p>
+<p>evenSum = evenSum + i;</p>
+<p>else</p>
+<p>oddSum = oddSum + i;</p>
+<p>}</p>
+<p>printf("Sum of even numbers = %d\n", evenSum);</p>
+<p>printf("Sum of odd numbers = %d\n", oddSum);</p>
+<p>}</p>
+<h2>Question 42: Display odd / even numbers from 0 to 25</h2>
+<p>void q42(void)</p>
+<p>{</p>
+<p>int i;</p>
+<p>printf("Even numbers: ");</p>
+<p>for (i = 0; i &lt;= 25; i++)</p>
+<p>if (i % 2 == 0)</p>
+<p>printf("%d ", i);</p>
+<p>printf("\nOdd numbers : ");</p>
+<p>for (i = 0; i &lt;= 25; i++)</p>
+<p>if (i % 2 != 0)</p>
+<p>printf("%d ", i);</p>
+<p>printf("\n");</p>
+<p>}</p>
+<h2>Question 43: Check whether a given number is a palindrome</h2>
+<p>void q43(void)</p>
+<p>{</p>
+<p>int n, original, rev = 0, digit;</p>
+<p>printf("Enter a number: ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>original = n;</p>
+<p>while (n != 0) {</p>
+<p>digit = n % 10;</p>
+<p>rev = rev * 10 + digit;</p>
+<p>n = n / 10;</p>
+<p>}</p>
+<p>if (rev == original)</p>
+<p>printf("%d is a Palindrome\n", original);</p>
+<p>else</p>
+<p>printf("%d is not a Palindrome\n", original);</p>
+<p>}</p>
+<h1>D. Switch Case</h1>
+<h2>Question 44: Display the day name using a number (1-7)</h2>
+<p>void q44(void)</p>
+<p>{</p>
+<p>int day;</p>
+<p>printf("Enter a number (1-7): ");</p>
+<p>scanf("%d", &amp;day);</p>
+<p>switch (day) {</p>
+<p>case 1: printf("Monday\n"); break;</p>
+<p>case 2: printf("Tuesday\n"); break;</p>
+<p>case 3: printf("Wednesday\n"); break;</p>
+<p>case 4: printf("Thursday\n"); break;</p>
+<p>case 5: printf("Friday\n"); break;</p>
+<p>case 6: printf("Saturday\n"); break;</p>
+<p>case 7: printf("Sunday\n"); break;</p>
+<p>default: printf("Invalid number\n");</p>
+<p>}</p>
+<p>}</p>
+<h2>Question 45: Display the month name using a number (1-12)</h2>
+<p>void q45(void)</p>
+<p>{</p>
+<p>int month;</p>
+<p>printf("Enter a number (1-12): ");</p>
+<p>scanf("%d", &amp;month);</p>
+<p>switch (month) {</p>
+<p>case 1: printf("January\n"); break;</p>
+<p>case 2: printf("February\n"); break;</p>
+<p>case 3: printf("March\n"); break;</p>
+<p>case 4: printf("April\n"); break;</p>
+<p>case 5: printf("May\n"); break;</p>
+<p>case 6: printf("June\n"); break;</p>
+<p>case 7: printf("July\n"); break;</p>
+<p>case 8: printf("August\n"); break;</p>
+<p>case 9: printf("September\n"); break;</p>
+<p>case 10: printf("October\n"); break;</p>
+<p>case 11: printf("November\n"); break;</p>
+<p>case 12: printf("December\n"); break;</p>
+<p>default: printf("Invalid number\n");</p>
+<p>}</p>
+<p>}</p>
+<h2>Question 46: Display the number in words (0-9)</h2>
+<p>void q46(void)</p>
+<p>{</p>
+<p>int n;</p>
+<p>printf("Enter a number (0-9): ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>switch (n) {</p>
+<p>case 0: printf("Zero\n"); break;</p>
+<p>case 1: printf("One\n"); break;</p>
+<p>case 2: printf("Two\n"); break;</p>
+<p>case 3: printf("Three\n"); break;</p>
+<p>case 4: printf("Four\n"); break;</p>
+<p>case 5: printf("Five\n"); break;</p>
+<p>case 6: printf("Six\n"); break;</p>
+<p>case 7: printf("Seven\n"); break;</p>
+<p>case 8: printf("Eight\n"); break;</p>
+<p>case 9: printf("Nine\n"); break;</p>
+<p>default: printf("Please enter a number from 0 to 9\n");</p>
+<p>}</p>
+<p>}</p>
+<h2>Question 47: Print the name of a traffic signal color (1 = Red, 2 = Yellow, 3 = Green)</h2>
+<p>void q47(void)</p>
+<p>{</p>
+<p>int signal;</p>
+<p>printf("Enter signal number (1 = Red, 2 = Yellow, 3 = Green): ");</p>
+<p>scanf("%d", &amp;signal);</p>
+<p>switch (signal) {</p>
+<p>case 1: printf("Red - Stop\n"); break;</p>
+<p>case 2: printf("Yellow - Get Ready\n"); break;</p>
+<p>case 3: printf("Green - Go\n"); break;</p>
+<p>default: printf("Invalid signal number\n");</p>
+<p>}</p>
+<p>}</p>
+<h2>Question 48: Calculate the area of a square, rectangle, triangle and circle using a menu</h2>
+<p>void q48(void)</p>
+<p>{</p>
+<p>int choice;</p>
+<p>float a, b;</p>
+<p>printf("1. Square\n2. Rectangle\n3. Triangle\n4. Circle\n");</p>
+<p>printf("Enter your choice: ");</p>
+<p>scanf("%d", &amp;choice);</p>
+<p>switch (choice) {</p>
+<p>case 1:</p>
+<p>printf("Enter side: ");</p>
+<p>scanf("%f", &amp;a);</p>
+<p>printf("Area of square = %.2f\n", a * a);</p>
+<p>break;</p>
+<p>case 2:</p>
+<p>printf("Enter length and breadth: ");</p>
+<p>scanf("%f %f", &amp;a, &amp;b);</p>
+<p>printf("Area of rectangle = %.2f\n", a * b);</p>
+<p>break;</p>
+<p>case 3:</p>
+<p>printf("Enter base and height: ");</p>
+<p>scanf("%f %f", &amp;a, &amp;b);</p>
+<p>printf("Area of triangle = %.2f\n", 0.5 * a * b);</p>
+<p>break;</p>
+<p>case 4:</p>
+<p>printf("Enter radius: ");</p>
+<p>scanf("%f", &amp;a);</p>
+<p>printf("Area of circle = %.2f\n", PI * a * a);</p>
+<p>break;</p>
+<p>default:</p>
+<p>printf("Invalid choice\n");</p>
+<p>}</p>
+<p>}</p>
+<h2>Question 49: Display the season based on a number (1 = Summer, 2 = Rainy, 3 = Winter)</h2>
+<p>void q49(void)</p>
+<p>{</p>
+<p>int n;</p>
+<p>printf("Enter number (1 = Summer, 2 = Rainy, 3 = Winter): ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>switch (n) {</p>
+<p>case 1: printf("Summer season\n"); break;</p>
+<p>case 2: printf("Rainy season\n"); break;</p>
+<p>case 3: printf("Winter season\n"); break;</p>
+<p>default: printf("Invalid number\n");</p>
+<p>}</p>
+<p>}</p>
+<h2>Question 50: Print the grade based on a choice (A, B, C, D, F)</h2>
+<p>void q50(void)</p>
+<p>{</p>
+<p>char grade;</p>
+<p>printf("Enter grade (A, B, C, D, F): ");</p>
+<p>scanf(" %c", &amp;grade);</p>
+<p>switch (grade) {</p>
+<p>case 'A': case 'a': printf("Excellent\n"); break;</p>
+<p>case 'B': case 'b': printf("Very Good\n"); break;</p>
+<p>case 'C': case 'c': printf("Good\n"); break;</p>
+<p>case 'D': case 'd': printf("Pass\n"); break;</p>
+<p>case 'F': case 'f': printf("Fail\n"); break;</p>
+<p>default: printf("Invalid grade\n");</p>
+<p>}</p>
+<p>}</p>
+<h1>E. Arrays and Matrix</h1>
+<h2>Question 51: Calculate the sum of all elements of an array</h2>
+<p>void q51(void)</p>
+<p>{</p>
+<p>int arr[100], n, i, sum = 0;</p>
+<p>printf("Enter number of elements: ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>printf("Enter %d elements: ", n);</p>
+<p>for (i = 0; i &lt; n; i++) {</p>
+<p>scanf("%d", &amp;arr[i]);</p>
+<p>sum = sum + arr[i];</p>
+<p>}</p>
+<p>printf("Sum of all elements = %d\n", sum);</p>
+<p>}</p>
+<h2>Question 52: Perform matrix addition</h2>
+<p>void q52(void)</p>
+<p>{</p>
+<p>int a[3][3], b[3][3], sum[3][3], i, j;</p>
+<p>printf("Enter elements of first 3x3 matrix:\n");</p>
+<p>for (i = 0; i &lt; 3; i++)</p>
+<p>for (j = 0; j &lt; 3; j++)</p>
+<p>scanf("%d", &amp;a[i][j]);</p>
+<p>printf("Enter elements of second 3x3 matrix:\n");</p>
+<p>for (i = 0; i &lt; 3; i++)</p>
+<p>for (j = 0; j &lt; 3; j++)</p>
+<p>scanf("%d", &amp;b[i][j]);</p>
+<p>printf("Sum of the matrices:\n");</p>
+<p>for (i = 0; i &lt; 3; i++) {</p>
+<p>for (j = 0; j &lt; 3; j++) {</p>
+<p>sum[i][j] = a[i][j] + b[i][j];</p>
+<p>printf("%d\t", sum[i][j]);</p>
+<p>}</p>
+<p>printf("\n");</p>
+<p>}</p>
+<p>}</p>
+<h2>Question 53: Perform matrix subtraction</h2>
+<p>void q53(void)</p>
+<p>{</p>
+<p>int a[3][3], b[3][3], diff[3][3], i, j;</p>
+<p>printf("Enter elements of first 3x3 matrix:\n");</p>
+<p>for (i = 0; i &lt; 3; i++)</p>
+<p>for (j = 0; j &lt; 3; j++)</p>
+<p>scanf("%d", &amp;a[i][j]);</p>
+<p>printf("Enter elements of second 3x3 matrix:\n");</p>
+<p>for (i = 0; i &lt; 3; i++)</p>
+<p>for (j = 0; j &lt; 3; j++)</p>
+<p>scanf("%d", &amp;b[i][j]);</p>
+<p>printf("Difference of the matrices:\n");</p>
+<p>for (i = 0; i &lt; 3; i++) {</p>
+<p>for (j = 0; j &lt; 3; j++) {</p>
+<p>diff[i][j] = a[i][j] - b[i][j];</p>
+<p>printf("%d\t", diff[i][j]);</p>
+<p>}</p>
+<p>printf("\n");</p>
+<p>}</p>
+<p>}</p>
+<h2>Question 54: Reverse the elements of an array</h2>
+<p>void q54(void)</p>
+<p>{</p>
+<p>int arr[100], n, i;</p>
+<p>printf("Enter number of elements: ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>printf("Enter %d elements: ", n);</p>
+<p>for (i = 0; i &lt; n; i++)</p>
+<p>scanf("%d", &amp;arr[i]);</p>
+<p>printf("Reversed array: ");</p>
+<p>for (i = n - 1; i &gt;= 0; i--) /* print from last to first */</p>
+<p>printf("%d ", arr[i]);</p>
+<p>printf("\n");</p>
+<p>}</p>
+<h2>Question 55: Find the largest element in an array</h2>
+<p>void q55(void)</p>
+<p>{</p>
+<p>int arr[100], n, i, largest;</p>
+<p>printf("Enter number of elements: ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>printf("Enter %d elements: ", n);</p>
+<p>for (i = 0; i &lt; n; i++)</p>
+<p>scanf("%d", &amp;arr[i]);</p>
+<p>largest = arr[0];</p>
+<p>for (i = 1; i &lt; n; i++)</p>
+<p>if (arr[i] &gt; largest)</p>
+<p>largest = arr[i];</p>
+<p>printf("Largest element = %d\n", largest);</p>
+<p>}</p>
+<h2>Question 56: Find the smallest element in an array</h2>
+<p>void q56(void)</p>
+<p>{</p>
+<p>int arr[100], n, i, smallest;</p>
+<p>printf("Enter number of elements: ");</p>
+<p>scanf("%d", &amp;n);</p>
+<p>printf("Enter %d elements: ", n);</p>
+<p>for (i = 0; i &lt; n; i++)</p>
+<p>scanf("%d", &amp;arr[i]);</p>
+<p>smallest = arr[0];</p>
+<p>for (i = 1; i &lt; n; i++)</p>
+<p>if (arr[i] &lt; smallest)</p>
+<p>smallest = arr[i];</p>
+<p>printf("Smallest element = %d\n", smallest);</p>
+<p>}</p>
+<h1>Main Menu: choose which program to run</h1>
+<p>int main(void)</p>
+<p>{</p>
+<p>/* array of function pointers, one for each question */</p>
+<p>void (*programs[56])(void) = {</p>
+<p>q1, q2, q3, q4, q5, q6, q7, q8, q9, q10,</p>
+<p>q11, q12, q13, q14, q15, q16, q17, q18, q19, q20,</p>
+<p>q21, q22, q23, q24, q25, q26, q27, q28, q29, q30,</p>
+<p>q31, q32, q33, q34, q35, q36, q37, q38, q39, q40,</p>
+<p>q41, q42, q43, q44, q45, q46, q47, q48, q49, q50,</p>
+<p>q51, q52, q53, q54, q55, q56</p>
+<p>};</p>
+<p>int choice;</p>
+<p>while (1) {</p>
+<p>printf("\nEnter question number (1-56), or 0 to exit: ");</p>
+<p>if (scanf("%d", &amp;choice) != 1 || choice == 0)</p>
+<p>break;</p>
+<p>if (choice &lt; 1 || choice &gt; 56) {</p>
+<p>printf("Please enter a number between 1 and 56\n");</p>
+<p>continue;</p>
+<p>}</p>
+<p>printf("\n");</p>
+<p>programs[choice - 1]();</p>
+<p>}</p>
+<p>printf("Thank you!\n");</p>
+<p>return 0;</p>
+<p>}</p>
